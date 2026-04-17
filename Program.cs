@@ -35,7 +35,14 @@ namespace TallerIujo01
 			
 			Console.WriteLine(string.Format("el id es: {0} del usuario {1} su tarea es {2} con la nota {3}", id, nombre, tarea, nota));
 			
+			
 			string rutaraiz =Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "DatosIUJO");
+			
+			if(!Directory.Exists("rutaraiz")){
+				Directory.CreateDirectory("rutaraiz");
+				Console.WriteLine("creado directorio correctamente");
+				
+			}
 			string archivotexto =Path.Combine(rutaraiz, "notas.txt");
 			Console.WriteLine(archivotexto);
 			
